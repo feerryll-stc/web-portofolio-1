@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ferryl Kineshya Logen | Artist Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config Verbatim -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#574500",
+                    "surface-container-low": "#f3f3f3",
+                    "on-tertiary-container": "#493f21",
+                    "surface-dim": "#dadada",
+                    "tertiary": "#695d3d",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#c6c4df",
+                    "on-tertiary-fixed-variant": "#514627",
+                    "surface": "#f9f9f9",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#1a1a2d",
+                    "primary": "#020111",
+                    "on-primary-container": "#84839b",
+                    "on-surface-variant": "#47464c",
+                    "error": "#ba1a1a",
+                    "secondary": "#735c00",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#f2e1b8",
+                    "primary-container": "#1b1b2f",
+                    "tertiary-container": "#b9aa84",
+                    "primary-fixed": "#e2e0fc",
+                    "surface-variant": "#e2e2e2",
+                    "on-background": "#1a1c1c",
+                    "secondary-fixed": "#ffe088",
+                    "inverse-primary": "#c6c4df",
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary-fixed-variant": "#45455b",
+                    "tertiary-fixed-dim": "#d5c59e",
+                    "surface-bright": "#f9f9f9",
+                    "background": "#f9f9f9",
+                    "on-error-container": "#93000a",
+                    "outline": "#78767d",
+                    "secondary-container": "#fed65b",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-secondary-container": "#745c00",
+                    "surface-tint": "#5d5c73",
+                    "surface-container": "#eeeeee",
+                    "surface-container-high": "#e8e8e8",
+                    "secondary-fixed-dim": "#e9c349",
+                    "inverse-surface": "#2f3131",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#c8c5cd",
+                    "on-tertiary-fixed": "#231b02",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1a1c1c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "24px",
+                    "container-max": "1280px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "label-caps": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .typing-cursor::after {
+            content: '|';
+            animation: blink 1s infinite;
+            color: #735c00;
+        }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+
+        .gold-line {
+            background: linear-gradient(to bottom, transparent, #D4AF37, transparent);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary-container/30">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="palette">palette</span>
+<span class="font-headline-md text-headline-md font-medium text-primary tracking-tight">Ferryl Kineshya Logen</span>
+</div>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors duration-300">Contact</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col justify-center px-margin-mobile pt-10 pb-section-gap overflow-hidden">
+<div class="relative w-full max-w-md mx-auto aspect-[3/4] mb-12 shadow-sm scale-up">
+<img alt="Portrait of Ferryl Kineshya Logen" class="w-full h-full object-cover grayscale-[20%]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5FOnvmrrfsFBHQgutA4Lee8YHjRcS-Pww1Apb8LL0p8n8Pj79Lko3J497NkqxaSMfFsH6EKWqCrlEAldOXtM_3YrGbsnjY2ys1F4CBMdtrLwIkAPtAyxk4Zn6_V1VvKrQi07Ea3t7iMCCYrC0H_yBBQ4psy3kLX4QqnDc6gjyVUVBBpLPllpGT-GqgduNTZBYw6fTlI3b8398JziAoXN76BO924OWXx-juxNCSnQN9B1Hz6nj6ilE8pXiXCPLGUnNQJg"/>
+<div class="absolute inset-0 border-[12px] border-surface pointer-events-none"></div>
+</div>
+<div class="text-center max-w-2xl mx-auto space-y-6">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight typing-cursor h-10" id="typing-hero"></h1>
+<p class="font-label-caps text-label-caps text-secondary tracking-widest">STUDENT • ARTIST • PAINTER</p>
+<p class="font-body-md text-body-md text-on-surface-variant px-4">
+                    Famous painter at SMA Stella Duce 1, merging the worlds of fine art and web development. Creating silent visual stories through canvas and code.
+                </p>
+<div class="flex flex-col gap-4 pt-4 px-6">
+<a class="bg-primary text-on-primary py-4 font-label-caps text-label-caps text-center transition-all hover:opacity-90 active:scale-[0.98]" href="#gallery">EXPLORE MY WORKS</a>
+<a class="border border-secondary text-primary py-4 font-label-caps text-label-caps text-center transition-all hover:bg-secondary-container/10 active:scale-[0.98]" href="#contact">CONTACT ME</a>
+</div>
+</div>
+</section>
+<!-- About Me -->
+<section class="px-margin-mobile py-section-gap bg-surface-container-lowest">
+<div class="fade-in">
+<h2 class="font-headline-md text-headline-md text-primary mb-8 border-l-4 border-secondary pl-4">The Artistic Journey</h2>
+<div class="space-y-6 text-on-surface-variant leading-relaxed">
+<p>My name is Ferryl, and my world is defined by colors and logic. Based in the heart of my education at SMA Stella Duce 1, I've spent years honing my craft in traditional oil and watercolor painting.</p>
+<p>However, art isn't limited to the brush. I've discovered a new canvas in the digital realm—exploring the structures of HTML and CSS. I believe that a well-structured website is as much a masterpiece as a finished painting on canvas.</p>
+</div>
+</div>
+</section>
+<!-- Skills Cards - Bento Style -->
+<section class="px-margin-mobile py-section-gap">
+<h2 class="font-headline-md text-headline-md text-primary mb-10 text-center">Core Disciplines</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 bg-surface-container-low p-6 flex flex-col justify-between aspect-video fade-in">
+<span class="font-label-caps text-label-caps text-secondary">CREATIVITY</span>
+<div class="flex justify-between items-baseline">
+<span class="font-display-lg text-4xl text-primary">100%</span>
+<span class="material-symbols-outlined text-secondary" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+</div>
+<div class="bg-surface-container p-5 fade-in">
+<span class="font-label-caps text-[10px] text-on-surface-variant">PAINTING</span>
+<div class="mt-4 font-headline-md text-headline-md text-primary">95%</div>
+</div>
+<div class="bg-surface-container p-5 fade-in">
+<span class="font-label-caps text-[10px] text-on-surface-variant">ILLUSTRATION</span>
+<div class="mt-4 font-headline-md text-headline-md text-primary">90%</div>
+</div>
+<div class="bg-surface-container p-5 fade-in">
+<span class="font-label-caps text-[10px] text-on-surface-variant">HTML</span>
+<div class="mt-4 font-headline-md text-headline-md text-primary">80%</div>
+</div>
+<div class="bg-surface-container p-5 fade-in">
+<span class="font-label-caps text-[10px] text-on-surface-variant">CSS</span>
+<div class="mt-4 font-headline-md text-headline-md text-primary">75%</div>
+</div>
+</div>
+</section>
+<!-- Paintings Gallery -->
+<section class="px-margin-mobile py-section-gap bg-surface" id="gallery">
+<div class="flex justify-between items-end mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">Atelier<br/>Portfolio</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant opacity-50">SELECTED WORKS</span>
+</div>
+<div class="grid grid-cols-2 gap-x-4 gap-y-12">
+<!-- Painting 1 -->
+<div class="group fade-in">
+<div class="aspect-[4/5] bg-surface-variant mb-4 overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A delicate oil painting of a single white lily against a dark, moody background, showcasing fine brushstrokes and soft light-mode highlights. The painting has a premium, gallery-style feel with a focus on textures and subtle tonal shifts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtUIdDgWnuYVmmYALiF7hsmh16krbVWzH3w2KCDug13TwCzETJN_18NJZXhzBYvVnSfQ8Iy-dPe4NgHbpR8YEmzQ91ZNfC0d2xGMbEBRnywJO-_3OJnjkqK7Yd2iC4tMYOdBTXNMa9qHuXxvpfmPUFE86Cdzzf7aGVAHhYuA3a_w2VeRcPvL5piKAaxSHiK0slfg5nJ6YI8Zc3MnTharsU9cAvAdKH5PL7d1_oRnn5AtjWXTzyfhk8Sg"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-label-caps text-[10px] text-primary">WHISPERING PETALS</h3>
+<p class="font-body-md text-[12px] text-on-surface-variant">2024</p>
+</div>
+</div>
+<!-- Painting 2 -->
+<div class="group fade-in mt-8">
+<div class="aspect-[4/5] bg-surface-variant mb-4 overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An abstract watercolor painting featuring fluid gold and deep navy washes that blend into a minimalist white canvas. The style is modern classicism, emphasizing whitespace and a refined, editorial aesthetic suitable for a high-end art portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA2U5Z1NrFlH_xrWTHiGBBZLQORUsAFMOa-WfKOr3ae9pnCxSdMptOZh-Dk_JEolrIIbaB4PJDsgN-FamH3e5CO09muzYVEzfvbEYhPFAMpCzsT-sBpyyd0FSTwH95vd2UTG91Xog9CKNcj0u02ZsmQo3bjm56nIpysa4L5XiRn6a3va56Ak5UYqT3lLBizfGEQCifpSzfwFaeyVp8a70DEaAXmHh7B3lEHB0ztJLqqNoNzuFtAoZvAg"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-label-caps text-[10px] text-primary">GOLDEN ECHO</h3>
+<p class="font-body-md text-[12px] text-on-surface-variant">2024</p>
+</div>
+</div>
+<!-- Painting 3 -->
+<div class="group fade-in">
+<div class="aspect-[4/5] bg-surface-variant mb-4 overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A professional portrait of an urban landscape rendered in sharp, geometric lines and a limited palette of grey and gold accents. The lighting is ethereal and high-key, maintaining a clean and minimalist look that highlights the artist's attention to detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWw_vc70zgjP_eHQ-aQ_55e0TJPgepyrxSAMw0c25Q03A89KhpJK-_qIgvj99dJs_B4_SfHF5FtmuXp2c_quqElk9WVdOQWkDdo3jRPzP_WMD8wM5HT1MLZwvIR9X22BWIcQpSLUgoQ0i_27H6lP6zgorqMbVgysdxpPaN0LBCFlPLkfOWNOdlq2qbjSs6DQbHDfEgJH8KVsD29WVflKFoHe4PYEkmJMmyW3AC75vt3qiBMlCpCmM36Q"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-label-caps text-[10px] text-primary">URBAN SILENCE</h3>
+<p class="font-body-md text-[12px] text-on-surface-variant">2023</p>
+</div>
+</div>
+<!-- Painting 4 -->
+<div class="group fade-in mt-8">
+<div class="aspect-[4/5] bg-surface-variant mb-4 overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A botanical illustration of various wild flowers, drawn with meticulous fine lines and delicate gold leaf highlights. The background is a soft off-white, emphasizing a light-mode editorial design. The overall feel is quiet, expansive, and prestigious." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsrTkOx-hByrwZ9THkR3Yg7vTl1Xw3yO-pqzlal2L2kwj1xeD6AlJHFQ9QDPEFLmOL7W3wAW4_VmvV77hj7KcCfC0baaVasX5hLVhY-89Q9OWgAMYbLTnooSH7actw60UgFD10IcTIgk1PZgU4lJcptM3js1P_zekujaPZbnhlDLGmm7yjvN3fJwLzQT2yH9-8zKTW6wOBpwa_cNrcSEebuXPYbZEpX5uT4HrXbJReJMfxsXhNib4Qaw"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-label-caps text-[10px] text-primary">WILDERNESS STUDY</h3>
+<p class="font-body-md text-[12px] text-on-surface-variant">2023</p>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="font-label-caps text-label-caps text-secondary underline underline-offset-8 decoration-1 hover:decoration-2 transition-all">VIEW ALL PAINTINGS</button>
+</div>
+</section>
+<!-- Learning Journey Slider -->
+<section class="py-section-gap bg-surface-container-low overflow-hidden">
+<div class="px-margin-mobile mb-10">
+<h2 class="font-headline-md text-headline-md text-primary">Learning Curve</h2>
+<p class="font-body-md text-on-surface-variant mt-2">Evolution from canvas to code.</p>
+</div>
+<div class="flex overflow-x-auto snap-x snap-mandatory no-scrollbar px-margin-mobile gap-6 pb-10">
+<!-- Slide 1 -->
+<div class="min-w-[85vw] snap-center bg-surface p-8 shadow-sm border-t-2 border-secondary">
+<div class="flex justify-between items-start mb-6">
+<span class="font-label-caps text-[10px] text-secondary">PHASE 01</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="code">code</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">HTML Basic</h3>
+<ul class="space-y-3 font-body-md text-on-surface-variant">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> Semantic Tags</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> Document Structure</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> Image Handling</li>
+</ul>
+<div class="mt-8 aspect-video bg-surface-variant relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="A clean screenshot of code snippet editor showing structured HTML tags, with a soft blur on the edges. The color scheme is light mode with subtle syntax highlighting in navy and gold tones, reflecting a professional learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8iQFo5-6lJH4hWEX5hNVuoHYDi2lYZRq0T43kmotB253Avv2nV9SLynWfib9eQgJAxfcWx7tWl4dVJRcgUxks_7NUP22N1Wf1irgqsbKoBTPvUnhGZfRDng-jQHVwjR8RHp2cY451lL4W1afZZVEeQ5xdGUHz9kSDSzWC2mQlY9JrQ7nSZSvWR4AkHfDByk5cRG-0BHgOByhOioi21alOc-DKtoaNMbSl7QWWqz8srb_1gVADG7xsYQ"/>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="min-w-[85vw] snap-center bg-surface p-8 shadow-sm border-t-2 border-secondary">
+<div class="flex justify-between items-start mb-6">
+<span class="font-label-caps text-[10px] text-secondary">PHASE 02</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="palette">palette</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">CSS Styling</h3>
+<ul class="space-y-3 font-body-md text-on-surface-variant">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> Flexbox Layouts</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> Typography Systems</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> Color Theory</li>
+</ul>
+<div class="mt-8 aspect-video bg-surface-variant relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="A professional dashboard showing a CSS style guide with color swatches in navy, gold, and white. The layout is minimalist and airy, with elegant typography showcasing font families and spacing rules in a high-end UI design environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7sJSEATxQoNZSWQLiFBoH9C_j_m_TsDlyRNRqbwSmvLtSMOzQJKwytR97ZVrG9_U4n6FZdKr7WH7ldbRqqxICVbDLoXE7tvKljA1ZVod3Y9tzcCQokzSVNMw-3hqrni_z12f_YI1jQbBHY-xw0XD2MvblS7kkbrwAXoeMwrvoqWX9nQgkaXnx1LGP-NrPFdycBBtefLUGOGujURBSctP1-c_21LVStec9kTGB7TEP0HG9VIC8557vdg"/>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="min-w-[85vw] snap-center bg-surface p-8 shadow-sm border-t-2 border-secondary">
+<div class="flex justify-between items-start mb-6">
+<span class="font-label-caps text-[10px] text-secondary">PHASE 03</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Mini Project</h3>
+<ul class="space-y-3 font-body-md text-on-surface-variant">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> Responsive Design</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> Interactive Elements</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-secondary flex-shrink-0"></span> UI/UX Portfolio</li>
+</ul>
+<div class="mt-8 aspect-video bg-surface-variant relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="A sleek mobile interface prototype of an art gallery app, featuring high-key lighting, minimalist cards, and large whitespace. The design is displayed on a high-resolution screen with soft ambient shadows and gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2IEqJHlgKNxNGUzihXUihPIWaTgeyYEyw0LJIcAIOw3bcVnLAyGlOtH9gZ0Q6vdjBSR1F7a4il1Jzk0xJNkVPIRcaDassNFcaLSQU5K26oJLrtp3AEQH2X_S0xVn56_n7QvkitntfBUq2W3Wm8dR_KVWTUJzfbeiwa6gyWDnMjNFwDSH25r4-aZRMLH59K4wMIIky_nzg4x-gvTISUBxf0ym1WOiQ0D8XPLJ8ZkixTUZwPRqa0gNTUg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievement Timeline -->
+<section class="px-margin-mobile py-section-gap bg-surface relative overflow-hidden">
+<h2 class="font-headline-md text-headline-md text-primary mb-16">Milestones</h2>
+<div class="relative ml-4 space-y-20 border-l border-outline-variant">
+<!-- Achievement 1 -->
+<div class="relative pl-10 fade-in">
+<div class="absolute -left-[5px] top-1.5 w-[10px] h-[10px] bg-secondary rotate-45"></div>
+<span class="font-label-caps text-[10px] text-secondary">2024</span>
+<h3 class="font-body-lg text-primary font-bold mt-2">Juara Melukis Nasional</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-sm">Awarded for the "Silent Wilderness" collection at the National Arts Festival.</p>
+</div>
+<!-- Achievement 2 -->
+<div class="relative pl-10 fade-in">
+<div class="absolute -left-[5px] top-1.5 w-[10px] h-[10px] bg-secondary rotate-45"></div>
+<span class="font-label-caps text-[10px] text-secondary">2025</span>
+<h3 class="font-body-lg text-primary font-bold mt-2">Pameran Seni SMA Stella Duce 1</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-sm">Sole curator and lead artist for the "Modern Classicism" exhibition.</p>
+</div>
+<!-- Achievement 3 -->
+<div class="relative pl-10 fade-in">
+<div class="absolute -left-[5px] top-1.5 w-[10px] h-[10px] bg-secondary rotate-45"></div>
+<span class="font-label-caps text-[10px] text-secondary">2026</span>
+<h3 class="font-body-lg text-primary font-bold mt-2">Belajar HTML &amp; CSS</h3>
+<p class="font-body-md text-on-surface-variant mt-1 text-sm">Expanding horizons into creative development and digital architecture.</p>
+</div>
+</div>
+</section>
+<!-- Contact Form -->
+<section class="px-margin-mobile py-section-gap bg-surface-container-lowest" id="contact">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary">Inquiries</h2>
+<p class="font-body-md text-on-surface-variant mt-2">Let's discuss your next project or collaboration.</p>
+</div>
+<form class="space-y-12">
+<div class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant py-4 focus:outline-none focus:border-secondary transition-colors placeholder:font-label-caps placeholder:text-[10px] placeholder:tracking-widest" placeholder="Name" type="text"/>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant py-4 focus:outline-none focus:border-secondary transition-colors placeholder:font-label-caps placeholder:text-[10px] placeholder:tracking-widest" placeholder="Email" type="email"/>
+</div>
+<div class="relative">
+<textarea class="w-full bg-transparent border-b border-outline-variant py-4 focus:outline-none focus:border-secondary transition-colors placeholder:font-label-caps placeholder:text-[10px] placeholder:tracking-widest" placeholder="Message" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 font-label-caps text-label-caps tracking-widest hover:bg-primary/90 transition-all" type="submit">SEND MESSAGE</button>
+</form>
+<div class="mt-20 flex flex-col items-center gap-8">
+<span class="font-label-caps text-[10px] text-outline-variant">CONNECT ON SOCIALS</span>
+<div class="flex gap-12">
+<a class="group" href="#">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-secondary transition-colors">INSTAGRAM</span>
+</a>
+<a class="group" href="#">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-secondary transition-colors">LINKEDIN</span>
+</a>
+<a class="group" href="#">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-secondary transition-colors">BEHANCE</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 bg-surface border-t border-outline-variant/20">
+<div class="flex flex-col items-center px-margin-mobile max-w-container-max mx-auto space-y-8">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md text-primary">Atelier Serenity</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60 text-center">
+                © 2024 Ferryl Kineshya Logen. Atelier Serenity Portfolio.
+            </p>
+<div class="flex gap-6">
+<a class="text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-secondary transition-all transform hover:scale-105" href="#">Instagram</a>
+<a class="text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-secondary transition-all transform hover:scale-105" href="#">LinkedIn</a>
+<a class="text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-secondary transition-all transform hover:scale-105" href="#">Behance</a>
+</div>
+</div>
+</footer>
+<script>
+        // Typing effect for Hero
+        const text = "Ferryl Kineshya Logen";
+        let i = 0;
+        const typingHero = document.getElementById('typing-hero');
+        
+        function typeWriter() {
+            if (i < text.length) {
+                typingHero.innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typeWriter, 100);
+            }
+        }
+        
+        window.onload = typeWriter;
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body></html>
